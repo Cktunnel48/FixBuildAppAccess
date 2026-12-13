@@ -1,0 +1,11 @@
+{
+    "Message": "This app blocked by developer! Contact: Fixbuild!",
+    "app.fixbuild.vpncore.reddunevpn": {
+        "isDestroy": false,
+        "isCheck": true,
+        "cBlockApi": "vwMtcLx5VoBL2vZlM07NExCo9riJ1714Gsj1737WdMHMNzwcx5c3keKJnaM=",
+        "cBlockGet": "Iv83A6JTryiKbGmo7iTB1P6az6brTl+ZGAwknCPRHeEwkynDvsKr3JPf9fvii8l6nouuYSyB4J96kQHO",
+        "cBlockPost": "VgD68fpMvAgApUsXnJ5XklzsKV3HCabIzS7JTLEsYAY4BNtPcpa7pASeLbM=",
+        "cBlockNotice": "R89kPf5mDJZJpdEddP8VdfBFxaq3e7zFpWGDeo5YpLvebZzfDflHCu5glWSgGCYXzYFU+CHMAmT4SR+/GXyRsuNtXO4BusGX3vWDwVTnFFXXeVdhn+aV783mazYK+44L"
+    }
+}
